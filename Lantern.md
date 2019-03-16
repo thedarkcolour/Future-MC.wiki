@@ -1,1 +1,1 @@
-![Lantern](https://imgur.com/Pr0DRDM)
+![Lantern](https://i.imgur.com/Pr0DRDM.png)

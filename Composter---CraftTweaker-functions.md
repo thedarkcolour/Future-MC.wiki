@@ -1,8 +1,26 @@
-To import Composter functions, add this import.
+# Adding Valid Items
 
-`import mods.minecraftfuture.Composter;`
+Adds the item (metadata sensitive) to the list of valid items for the composter with a given chance of success.
 
-Functions:
+```java
+// mods.minecraftfuture.Composter.addValidItem(IItemStack item, int chance);
+mods.minecraftfuture.Composter.addValidItem(<minecraft:stick>, 20);
+```
 
-`addValidItem(item, chance)`Adds the item with the given chance of success. `chance` can be 1-100. Example:
-`Composter.addValidItem(<minecraft:stick>, 20); // Adds stick with a success chance of 20 out of 100.`
+# Removing Valid Items
+
+Removes the item (metadata sensitive) from the list of valid items for the composter.
+
+```java
+// mods.minecraftfuture.Composter.removeValidItem(IItemStack item);
+mods.minecraftfuture.Composter.removeValidItem(<minecraft:potato>);
+```
+
+# Changing the Chance of an Item
+
+Changes the chance of success for a valid item (metadata sensitive) for the composter.
+
+```java
+// mods.minecraftfuture.Composter.replaceValidItemChance(IItemStack item, int newChance);
+mods.minecraftfuture.Composter.replaceValidItemChance(<minecraft:potato>, 100);
+```

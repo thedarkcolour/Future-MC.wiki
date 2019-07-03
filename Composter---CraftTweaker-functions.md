@@ -1,5 +1,7 @@
 To import Composter functions, add this import.
 
 `import mods.minecraftfuture.Composter;`
-To **add an item to the list of valid items**, use the addValidItem(item, chance) function.
-This method has two paramaters
+
+Functions:
+
+`addValidItem(item, chance)`    Adds the `item` with the given chance of success. `chance` can be 1-100.

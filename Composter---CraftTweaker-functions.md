@@ -1,3 +1,6 @@
+# Composter
+Modify the list of valid items for the composter. Here is the [default list of valid items](https://minecraft.gamepedia.com/Composter#Composting) with their chances of success.
+
 # Adding Valid Items
 
 Adds the item (metadata sensitive) to the list of valid items for the composter with a given chance of success.

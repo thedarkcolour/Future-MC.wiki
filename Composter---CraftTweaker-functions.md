@@ -4,4 +4,5 @@ To import Composter functions, add this import.
 
 Functions:
 
-`addValidItem(item, chance)`    Adds the `item` with the given chance of success. `chance` can be 1-100.
+`addValidItem(item, chance)`
+    Adds the `item` with the given chance of success. `chance` can be 1-100.

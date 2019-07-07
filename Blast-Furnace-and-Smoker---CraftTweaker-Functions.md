@@ -5,10 +5,10 @@ Modify the list of valid inputs for the blast furnace or smoker. These machines 
 Allows a recipe from the vanilla furnace to be used in the Smoker/Blast furnace that has the specified IItemStack input.
 
 ```java
-// mods.minecraftfuture.Smoker.addValidItem(IItemStack item, int chance);
+// mods.minecraftfuture.Smoker.addValidItem(IItemStack item);
 mods.minecraftfuture.Smoker.addValidItem(<minecraft:sand>); // Allows Glass to be crafted in the smoker.
 ```
 ```java
-// mods.minecraftfuture.BlastFurnace.addValidItem(IItemStack item, int chance);
+// mods.minecraftfuture.BlastFurnace.addValidItem(IItemStack item);
 mods.minecraftfuture.BlastFurnace.addValidItem(<minecraft:cobblestone>); // Allows Stone to be crafted in the blast furnace.
 ```

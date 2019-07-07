@@ -1,3 +1,3 @@
 Welcome to the Future MC wiki!
 
-This wiki contains information on all the content within my mod!
+This Wiki contains information about CraftTweaker functions for this mod's machines.

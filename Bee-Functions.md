@@ -1,4 +1,3 @@
-# Bee
 Add or remove valid flowers for pollination.
 
 # Allowing a flower

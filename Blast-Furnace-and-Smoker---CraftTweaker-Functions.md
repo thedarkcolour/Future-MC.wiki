@@ -17,6 +17,6 @@ mods.minecraftfuture.BlastFurnace.addValidItem(<minecraft:cobblestone>, <minecra
 mods.minecraftfuture.Smoker.removeRecipe(<minecraft:beef>); // Removes the recipe for cooking steak
 ```
 ```java
-// mods.minecraftfuture.BlastFurnace.removeValidInput(IItemStack input);
+// mods.minecraftfuture.BlastFurnace.removeRecipe(IItemStack input);
 mods.minecraftfuture.BlastFurnace.removeValidInput(<minecraft:diamond_ore>); // Removes the recipe for smelting diamonds
 ```

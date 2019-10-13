@@ -1,24 +1,22 @@
-Modify the list of valid inputs for the blast furnace or smoker. These machines have different ZenClasses, but their functions are the same. Blast Furnace and Smoker rely on normal furnace recipes, these functions choose which of the normal recipes can be used in the Blast Furnace or Smoker. The DEFAULT RECIPES for the Blast Furnace are any recipes that use an item whose OreDictionary name is prefixed with "ore". DEFAULT RECIPES for the Smoker are any recipes that use an edible item as an input.
+Add and remove recipes for the Blast Furnace and Smoker.
+If you want to change the output for a specific item like sand, you can remove its recipe and then add a new one.
 
-# Allowing a recipe
-Allows a recipe from the vanilla furnace to be used in the Smoker/BlastFurnace that has the specified IItemStack input.
-
+# Adding a recipe
 ```java
-// mods.minecraftfuture.Smoker.addValidItem(IItemStack item);
-mods.minecraftfuture.Smoker.addValidItem(<minecraft:sand>); // Allows Glass to be crafted in the smoker.
+// mods.minecraftfuture.Smoker.addValidItem(IItemStack input, IItemStack output);
+mods.minecraftfuture.Smoker.addValidItem(<minecraft:pumpkin>, <minecraft:seeds>); // Pumpkin -> Seeds
 ```
 ```java
-// mods.minecraftfuture.BlastFurnace.addValidItem(IItemStack item);
-mods.minecraftfuture.BlastFurnace.addValidItem(<minecraft:cobblestone>); // Allows Stone to be crafted in the blast furnace.
+// mods.minecraftfuture.BlastFurnace.addRecipe(IItemStack input, IItemStack output);
+mods.minecraftfuture.BlastFurnace.addValidItem(<minecraft:cobblestone>, <minecraftfuture>); // Cobblestone -> Smooth Stone
 ```
 
-# Disallowing a recipe
-Prevents the Smoker/BlastFurnace from crafting one of its default recipes with the specified IItemStack input.
+# Removing a recipe
 ```java
-// mods.minecraftfuture.Smoker.addValidInput(IItemStack item);
-mods.minecraftfuture.Smoker.addValidInput(<minecraft:beef>); // Prevents Steak from being cooked.
+// mods.minecraftfuture.Smoker.removeRecipe(IItemStack input);
+mods.minecraftfuture.Smoker.removeRecipe(<minecraft:beef>); // Removes the recipe for cooking steak
 ```
 ```java
-// mods.minecraftfuture.BlastFurnace.removeValidInput(IItemStack item);
-mods.minecraftfuture.BlastFurnace.removeValidInput(<minecraft:diamond_ore>); // Prevents Diamonds from being smelted.
+// mods.minecraftfuture.BlastFurnace.removeValidInput(IItemStack input);
+mods.minecraftfuture.BlastFurnace.removeValidInput(<minecraft:diamond_ore>); // Removes the recipe for smelting diamonds
 ```

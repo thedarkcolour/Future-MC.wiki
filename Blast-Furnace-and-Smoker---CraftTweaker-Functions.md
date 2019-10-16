@@ -3,12 +3,12 @@ If you want to change the output for a specific item like sand, you can remove i
 
 # Adding a recipe
 ```java
-// mods.minecraftfuture.Smoker.addValidItem(IItemStack input, IItemStack output);
-mods.minecraftfuture.Smoker.addValidItem(<minecraft:pumpkin>, <minecraft:seeds>); // Pumpkin -> Seeds
+// mods.minecraftfuture.Smoker.addRecipe(IItemStack input, IItemStack output);
+mods.minecraftfuture.Smoker.addRecipe(<minecraft:pumpkin>, <minecraft:seeds>); // Pumpkin -> Seeds
 ```
 ```java
 // mods.minecraftfuture.BlastFurnace.addRecipe(IItemStack input, IItemStack output);
-mods.minecraftfuture.BlastFurnace.addValidItem(<minecraft:cobblestone>, <minecraftfuture>); // Cobblestone -> Smooth Stone
+mods.minecraftfuture.BlastFurnace.addRecipe(<minecraft:cobblestone>, <minecraftfuture>); // Cobblestone -> Smooth Stone
 ```
 
 # Removing a recipe

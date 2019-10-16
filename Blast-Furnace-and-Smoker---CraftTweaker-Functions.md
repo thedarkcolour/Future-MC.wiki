@@ -18,5 +18,5 @@ mods.minecraftfuture.Smoker.removeRecipe(<minecraft:beef>); // Removes the recip
 ```
 ```java
 // mods.minecraftfuture.BlastFurnace.removeRecipe(IItemStack input);
-mods.minecraftfuture.BlastFurnace.removeValidInput(<minecraft:diamond_ore>); // Removes the recipe for smelting diamonds
+mods.minecraftfuture.BlastFurnace.removeRecipe(<minecraft:diamond_ore>); // Removes the recipe for smelting diamonds
 ```

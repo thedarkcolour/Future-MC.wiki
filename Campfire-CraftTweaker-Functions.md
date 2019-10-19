@@ -11,7 +11,7 @@ Removes a recipe for the given input.
 mods.minecraftfuture.Campfire.removeRecipe(<minecraft:beef>); // Removes beef from being cooked on the campfire
 ```
 # Clearing default recipes
-Call this before you add your recipes to remove all the defaults.
+Call this before you add your recipes to remove all the default recipes.
 ```java
 mods.minecraftfuture.Campfire.clearRecipes();
 ```

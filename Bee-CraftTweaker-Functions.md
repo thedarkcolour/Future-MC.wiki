@@ -13,3 +13,9 @@ Prevents the bee from searching and collecting pollen from this flower.
 // mods.minecraftfuture.Bee.removeFlower(IBlock flower);
 mods.minecraftfuture.Bee.removeFlower(<minecraft:red_flower>); // Prevents bees from collecting pollen from Poppies.
 ```
+
+# Clearing defaults
+If you want to overhaul the flowers that a bee can pollinate, use this function before you add your own recipes.
+```java
+mods.minecraftfuture.Bee.clearValidFlowers();
+```

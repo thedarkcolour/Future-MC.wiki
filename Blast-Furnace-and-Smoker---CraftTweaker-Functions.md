@@ -3,20 +3,20 @@ If you want to change the output for a specific item like sand, you can remove i
 
 # Adding a recipe
 ```java
-// mods.minecraftfuture.Smoker.addRecipe(IItemStack input, IItemStack output);
-mods.minecraftfuture.Smoker.addRecipe(<minecraft:pumpkin>, <minecraft:seeds>); // Pumpkin -> Seeds
+// mods.futuremc.Smoker.addRecipe(IItemStack input, IItemStack output);
+mods.futuremc.Smoker.addRecipe(<minecraft:pumpkin>, <minecraft:seeds>); // Pumpkin -> Seeds
 ```
 ```java
-// mods.minecraftfuture.BlastFurnace.addRecipe(IItemStack input, IItemStack output);
-mods.minecraftfuture.BlastFurnace.addRecipe(<minecraft:cobblestone>, <minecraftfuture>); // Cobblestone -> Smooth Stone
+// mods.futuremc.BlastFurnace.addRecipe(IItemStack input, IItemStack output);
+mods.futuremc.BlastFurnace.addRecipe(<minecraft:cobblestone>, <futuremc>); // Cobblestone -> Smooth Stone
 ```
 
 # Removing a recipe
 ```java
-// mods.minecraftfuture.Smoker.removeRecipe(IItemStack input);
-mods.minecraftfuture.Smoker.removeRecipe(<minecraft:beef>); // Removes the recipe for cooking steak
+// mods.futuremc.Smoker.removeRecipe(IItemStack input);
+mods.futuremc.Smoker.removeRecipe(<minecraft:beef>); // Removes the recipe for cooking steak
 ```
 ```java
-// mods.minecraftfuture.BlastFurnace.removeRecipe(IItemStack input);
-mods.minecraftfuture.BlastFurnace.removeRecipe(<minecraft:diamond_ore>); // Removes the recipe for smelting diamonds
+// mods.futuremc.BlastFurnace.removeRecipe(IItemStack input);
+mods.futuremc.BlastFurnace.removeRecipe(<minecraft:diamond_ore>); // Removes the recipe for smelting diamonds
 ```

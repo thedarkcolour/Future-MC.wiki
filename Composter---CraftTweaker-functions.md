@@ -6,8 +6,8 @@ Modify the list of valid items for the composter. Here is the [default list of v
 Adds the item (metadata sensitive) to the list of valid items for the composter with a given chance of success.
 
 ```java
-// mods.minecraftfuture.Composter.addValidItem(IItemStack item, int chance);
-mods.minecraftfuture.Composter.addValidItem(<minecraft:stick>, 20);
+// mods.futuremc.Composter.addValidItem(IItemStack item, int chance);
+mods.futuremc.Composter.addValidItem(<minecraft:stick>, 20);
 ```
 
 # Removing Valid Items
@@ -15,8 +15,8 @@ mods.minecraftfuture.Composter.addValidItem(<minecraft:stick>, 20);
 Removes the item (metadata sensitive) from the list of valid items for the composter.
 
 ```java
-// mods.minecraftfuture.Composter.removeValidItem(IItemStack item);
-mods.minecraftfuture.Composter.removeValidItem(<minecraft:potato>);
+// mods.futuremc.Composter.removeValidItem(IItemStack item);
+mods.futuremc.Composter.removeValidItem(<minecraft:potato>);
 ```
 
 # Changing the Chance of an Item
@@ -24,6 +24,6 @@ mods.minecraftfuture.Composter.removeValidItem(<minecraft:potato>);
 Changes the chance of success for a valid item (metadata sensitive) for the composter.
 
 ```java
-// mods.minecraftfuture.Composter.replaceValidItemChance(IItemStack item, int newChance);
-mods.minecraftfuture.Composter.replaceValidItemChance(<minecraft:potato>, 100);
+// mods.futuremc.Composter.replaceValidItemChance(IItemStack item, int newChance);
+mods.futuremc.Composter.replaceValidItemChance(<minecraft:potato>, 100);
 ```

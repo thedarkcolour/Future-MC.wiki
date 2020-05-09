@@ -14,12 +14,16 @@ import mods.futuremc.Bee;
 
 import crafttweaker.block.IBlockState;
 
-Bee.addFlower(
+Bee.addFlower(<blockstate:actuallyadditions:block_black_lotus>);
 ```
 
 # Disallowing a flower
 Prevents the bee from searching and collecting pollen from this flower.
 ```
+import mods.futuremc.Bee;
+   
+import crafttweaker.block.IBlockState;
+
 mods.futuremc.Bee.removeFlower(<minecraft:red_flower>);
 ```
 

@@ -12,8 +12,6 @@ mods.futuremc.BlastFurnace.addRecipe(<minecraft:cobblestone>, <futuremc>); // Co
 ```
 
 # Removing a recipe
-**You must disable FutureMC config options "Smoker copies furnace recipes"
-and "Blast Furnace copies furnace recipes" in order to use these functions.**
 ```java
 // mods.futuremc.Smoker.removeRecipe(IItemStack input);
 mods.futuremc.Smoker.removeRecipe(<minecraft:beef>); // Removes the recipe for cooking steak

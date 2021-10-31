@@ -8,7 +8,7 @@ mods.futuremc.Smoker.addRecipe(<minecraft:pumpkin>, <minecraft:seeds>); // Pumpk
 ```
 ```java
 // mods.futuremc.BlastFurnace.addRecipe(IItemStack input, IItemStack output);
-mods.futuremc.BlastFurnace.addRecipe(<minecraft:cobblestone>, <futuremc>); // Cobblestone -> Smooth Stone
+mods.futuremc.BlastFurnace.addRecipe(<minecraft:cobblestone>, <futuremc:smooth_stone>); // Cobblestone -> Smooth Stone
 ```
 
 # Removing a recipe

@@ -1,7 +1,7 @@
 # Adding a recipe
 Add a recipe that can be cooked on the campfire.
 ```java
-// mods.futuremc.Campfire.addRecipe(IItemStack input, IItemStack output, int duration);
+// mods.futuremc.Campfire.addRecipe(IIngredient input, IItemStack output, int duration);
 mods.futuremc.Campfire.addRecipe(<minecraft:cobblestone>, <minecraft:stone>, 1200); // Adds cobblestone -> stone recipe that takes 60 seconds to complete.
 ```
 # Removing a recipe
